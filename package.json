@@ -1,0 +1,12 @@
+{
+  "name": "javascript-traning",
+  "version": "1.0.0",
+  "description": "practice javascript and typescript",
+  "license": "ISC",
+  "author": "fabricio cunha",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
