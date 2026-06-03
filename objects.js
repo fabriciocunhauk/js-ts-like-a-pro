@@ -29,6 +29,8 @@ dog.bark = true;
 function Person(name) {
   this.name = name;
 }
+
+
 const person1 = new Person("Fabricio");
 
 // 4. ES6 Classes — syntactic sugar over constructor functions
